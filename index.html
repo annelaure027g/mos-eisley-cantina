@@ -7,91 +7,152 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   </head>
 
-  <header
-    class="flex flex-col items-center justify-between bg-slate-950 sticky top-0 z-20 border-b border-slate-800 font-semibold text-white px-8 py-5 gap-6 md:flex-row md:items-center md:justify-between"
-  >
-    <div class="flex flex-start items-center gap-4">
-      <strong
-        class="inline-flex size-12 shrink-0 items-center justify-center rounded-lg bg-linear-to-br from-violet-500 to-orange-500 text-lg text-black font-bold p-3"
-        >M</strong
+  <body>
+    <div
+      class="bg-linear-to-br from-slate-950 to-violet-950 text-slate-100 antialiased"
+    >
+      <header
+        class="bg-slate-950/60 backdrop-blur-sm sticky top-0 z-20 border-b border-slate-800 font-semibold text-slate-100"
       >
-      <p>Mos Eisley Cantina</p>
-    </div>
+        <div
+          class="mx-auto flex flex-wrap max-w-[1100px] flex-col items-center justify-between gap-6 px-8 py-5 md:flex-row md:items-center md:justify-between"
+        >
+          <div class="flex justify-start items-center gap-4">
+            <strong
+              class="inline-flex size-10 shrink-0 items-center justify-center rounded-lg bg-linear-to-br from-violet-500 to-amber-500 text-lg text-black font-bold p-3"
+              >M</strong
+            >
+            <p>Mos Eisley Cantina</p>
+          </div>
 
-    <div class="flex flex-start items-center gap-8">
-      <nav aria-label="Primary" class="flex flex-start items-center gap-4">
-        <a
-          href="#features"
-          class="rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-500"
-          >Features</a
-        >
-        <a
-          href="#menu"
-          class="rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-500"
-          >Menu</a
-        >
-        <a
-          href="#livemusic"
-          class="rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-500"
-          >Live music</a
-        >
-        <a
-          href="#signin"
-          class="rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-500"
-          >Sign in</a
-        >
-      </nav>
-
-      <button
-        a
-        href="reserve"
-        class="rounded-lg bg-violet-600 px-6 py-3 font-semibold text-white transition-colors hover:bg-violet-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-500"
-      >
-        Reserve a booth
-      </button>
-    </div>
-  </header>
-
-  <body
-    class="min-h-screen bg-linear-to-br from-slate-950 to-indigo-950 text-slate-100 antialiased px-8 py-5 gap-8"
-  >
-    <main>
-      <section
-        aria-label="Hero"
-        class="flex flex-col items-center justify-between py-6 gap-8 md:flex-row md:items-center md:justify-between"
-      >
-        <div class="px-8 py-6">
-          <p
-            class="inline-block rounded-lg ring-1 bg-indigo-950 bg-opacity-90 text-violet-300 px-2 py-0.1"
+          <div
+            class="flex justify-start flex-wrap items-center gap-8 text-slate-100"
           >
-            Open every night, 3BY
-          </p>
-          <h1 class="text-4xl font-bold text-white py-5">
-            Find your watering hole on
-            <span
-              class="bg-linear-to-r from-violet-500 to-orange-500 bg-clip-text text-transparent"
-              >Tatooine</span
+            <nav
+              aria-label="Primary"
+              class="flex justify-start items-center gap-4"
             >
-          </h1>
-          <p class="py-1">
-            Live music every night, smugglers welcome in the back booths, and
-            droids: please check the house policy at the door.
-          </p>
-          <div class="flex flex-row py-6 gap-8">
-            <a
-              href="#reserve"
-              class="rounded-lg bg-violet-600 px-6 py-3 font-semibold text-white transition-colors hover:bg-violet-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-500"
-              >Reserve a booth</a
+              <a
+                href="#features"
+                class="rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-500"
+                >Features</a
+              >
+              <a
+                href="#menu"
+                class="rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-500"
+                >Menu</a
+              >
+              <a
+                href="#livemusic"
+                class="rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-500"
+                >Live music</a
+              >
+              <a
+                href="#signin"
+                class="rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-500"
+                >Sign in</a
+              >
+            </nav>
+
+            <button
+              type="button"
+              class="cursor-pointer rounded-lg bg-violet-600 px-6 py-3 font-semibold text-white transition-colors hover:bg-violet-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-500"
             >
-            <a
-              href="#livemusic"
-              class="rounded-lg ring-1 bg-transparent border-white/10 px-6 py-3 font-semibold text-white transition-colors hover:bg-violet-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-500"
-              >See live music</a
-            >
+              Reserve a booth
+            </button>
           </div>
         </div>
-        <div>Lorem ipsum</div>
-      </section>
-    </main>
+      </header>
+
+      <main class="min-h-screen mx-auto max-w-[1100px] px-8 py-5">
+        <section
+          aria-label="Hero"
+          class="flex flex-col flex-wrap items-center justify-between py-6 gap-8 md:flex-row md:items-center md:justify-between"
+        >
+          <div class="flex-1 py-6">
+            <p
+              class="inline-block rounded-2xl ring-[0.3px] bg-indigo-950/90 text-violet-300 px-3 py-0.5"
+            >
+              <span class="animate-pulse"> • </span>Open every night, 3ABY
+            </p>
+            <h1 class="text-5xl font-bold text-white py-5">
+              Find your watering <br />hole on
+              <span
+                class="bg-linear-to-r from-violet-500 to-amber-500 bg-clip-text text-transparent"
+                >Tatooine</span
+              >
+            </h1>
+            <p class="py-1 text-slate-400">
+              Live music every night, smugglers welcome in the back booths,
+              <br />
+              and droids: please check the house policy at the door.
+            </p>
+            <div class="flex flex-row flex-wrap items-center py-6 gap-4">
+              <button
+                type="button"
+                class="cursor-pointer rounded-lg bg-violet-600 px-6 py-3 font-semibold text-white transition-colors hover:bg-violet-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-500"
+              >
+                Reserve a booth
+              </button>
+              <a
+                href="#livemusic"
+                class="rounded-lg ring-[0.3px] bg-transparent border-slate-800 px-6 py-3 font-semibold text-white transition-colors hover:bg-violet-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-500"
+                >See live music</a
+              >
+            </div>
+
+            <dl class="flex flex-row justify-start gap-14 py-6">
+              <div class="flex flex-col gap-1">
+                <dt class="text-sm text-slate-400">Booths</dt>
+                <dd class="text-2xl text-slate-100 font-bold">48</dd>
+              </div>
+
+              <div class="flex flex-col gap-1">
+                <dt class="text-sm text-slate-400">Live Bands</dt>
+                <dd class="text-2xl text-slate-100 font-bold">7 / week</dd>
+              </div>
+
+              <div class="flex flex-col gap-1">
+                <dt class="text-sm text-slate-400">Open since</dt>
+                <dd class="text-2xl text-slate-100 font-bold">5 BBY</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div
+            class="flex-1 shadow-lg rounded-xl ring-[0.3px] bg-slate-950/90 ring-slate-500"
+          >
+            <figure>
+              <img
+                src="images/unsplash-cantina.jpeg"
+                alt="A cantina on Tatooine"
+                class="rounded-t-xl ring-slate-500 aspect-4/5 object-cover object-center"
+              />
+
+              <figcaption
+                class="flex flex-row items-center justify-between py-3 px-5 gap-4"
+              >
+                <div>
+                  <span class="block text-lg text-slate-100 font-semibold">
+                    Tonight at the Cantina
+                  </span>
+                  <p class="text-sm text-slate-400">
+                    Figrin D'an & the Modal Nodes
+                  </p>
+                </div>
+
+                <div class="py-6">
+                  <p
+                    class="inline-block rounded-2xl ring-[0.3px] bg-yellow-900/90 border-yellow-900 text-yellow-300 px-3 py-0.5"
+                  >
+                    <span class="animate-pulse"> • </span>Live
+                  </p>
+                </div>
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+      </main>
+    </div>
   </body>
 </html>
